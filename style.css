@@ -1,0 +1,381 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  background-color: #141414;
+  width: 100%;
+  margin: 0 auto;
+}
+
+p {
+  color: white;
+}
+
+h2 {
+  color: white;
+}
+
+h3 {
+  color: white;
+}
+
+h4 {
+  color: white;
+}
+
+img {
+  max-width: 100%;
+}
+
+header {
+  background-color: #ff1493;
+  text-align: center;
+}
+
+h1 {
+  color: white;
+  border-bottom: 2px solid black;
+  font-size: 60px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+header a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 25px;
+  border-bottom: 2px solid black;
+}
+
+#apropos {
+  width: 65%;
+  margin: 0 auto;
+  border-bottom: 2px solid #ff1493;
+}
+
+#apropos h2 {
+  font-size: 50px;
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+#apropos img {
+  width: 45%;
+  max-width: 100%;
+}
+
+#apropos h3 {
+  font-size: 40px;
+  font-family: "Josefin Slab", serif;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+#apropos h4 {
+  font-size: 30px;
+  margin: 20px;
+}
+
+#apropos p {
+  font-size: 20px;
+  margin: 20px;
+}
+#cont-row-apropos {
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+#cont-column-apropos {
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+#auteur {
+  width: 65%;
+  margin: 0 auto;
+  border-bottom: 2px solid #ff1493;
+}
+
+#cont-row-auteur {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+}
+
+#auteur p {
+  font-size: 20px;
+  margin: 20px;
+}
+
+#auteur h2 {
+  font-size: 50px;
+  text-align: center;
+  margin: 40px;
+}
+
+#cont-row-auteur iframe {
+  width: 35%;
+  height: 250px;
+  border: 1px solid #ff1493;
+}
+
+#cont-row-auteur iframe {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+#cont-row-auteur iframe:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ff1493;
+}
+
+#cont-row-auteur p {
+  width: 30%;
+  box-sizing: border-box;
+  font-size: 20px;
+  margin: 20px;
+}
+
+#anime {
+  width: 65%;
+  margin: 0 auto;
+  border-bottom: 2px solid #ff1493;
+}
+
+#anime p {
+  font-size: 20px;
+  margin: 20px;
+  width: 40%;
+}
+
+#anime h2 {
+  font-size: 50px;
+  text-align: center;
+  margin: 40px;
+}
+
+#cont-row-anime {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+table {
+  color: white;
+  border: 2px solid #ff1493;
+  border-collapse: collapse;
+  width: 55%;
+  height: 450px;
+}
+
+caption {
+  font-size: 30px;
+  margin-bottom: 10px;
+  font-family: "Josefin Slab", serif;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+th {
+  font-size: 30px;
+  text-align: center;
+  border-bottom: 1px solid white;
+  border-left: 1px solid white;
+}
+
+td {
+  font-size: 20px;
+  text-align: center;
+  border-bottom: 1px solid white;
+  border-left: 1px solid white;
+}
+
+#manga {
+  width: 65%;
+  margin: 0 auto;
+  border-bottom: 2px solid #ff1493;
+}
+
+#manga p {
+  font-size: 20px;
+  margin: 20px;
+  width: 40%;
+}
+
+#manga h2 {
+  font-size: 50px;
+  text-align: center;
+  margin: 40px;
+}
+
+#cont-row-manga {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+#cont-grid {
+  width: 40%;
+  margin: 30px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(3, 180px);
+  grid-template-areas:
+    "giorno giorno tusk tusk"
+    "gyro sw sw kira"
+    "gyro pillar pillar kira";
+  gap: 10px;
+}
+
+#cont-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border: 2px solid white;
+  box-sizing: border-box;
+}
+
+#cont-grid img {
+  transition: transform 0.3s ease;
+}
+
+#cont-grid img:hover {
+  transform: scale(1.05);
+}
+
+#giorno {
+  grid-area: giorno;
+}
+
+#tusk {
+  grid-area: tusk;
+}
+
+#gyro {
+  grid-area: gyro;
+}
+
+#sw {
+  grid-area: sw;
+}
+
+#kira {
+  grid-area: kira;
+}
+
+#pillar {
+  grid-area: pillar;
+}
+
+footer {
+  background-color: #1c1c1c;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+footer h2 {
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+.formulaire-contact {
+  width: 50%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: #292929;
+  border: 2px solid #ff1493;
+  border-radius: 12px;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.formulaire-contact h2 {
+  color: white;
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.champ {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 10px;
+}
+
+.champ label {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.champ input {
+  padding: 15px;
+  font-size: 16px;
+  border: 1px solid #ff1493;
+  border-radius: 6px;
+  outline: none;
+}
+
+.champ input:focus {
+  box-shadow: 0 0 10px #ff1493;
+}
+
+.formulaire-contact button {
+  padding: 15px;
+  background-color: #ff1493;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.formulaire-contact button:hover {
+  background-color: #d90070;
+  transform: scale(1.03);
+}
+
+#source {
+  margin: 40px;
+}
+
+#source h3 {
+  font-size: 40px;
+  margin: 20px;
+}
+
+a {
+  color: white;
+  margin: 40px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 25px;
+}
